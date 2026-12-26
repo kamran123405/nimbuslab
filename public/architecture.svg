@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111e"/><stop offset="1" stop-color="#0a1a2b"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#29d7d1"/><stop offset="1" stop-color="#4b9eff"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity=".24"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4dd9d1"/></marker>
+    <style>text{font-family:Inter,Arial,sans-serif;fill:#e7f4ff}.muted{fill:#90a6bb}.title{font-size:31px;font-weight:700;letter-spacing:-.5px}.label{font-size:19px;font-weight:650}.body{font-size:14px}.box{fill:#102236;stroke:#25445e;stroke-width:1.5}.inner{fill:#0c1b2b;stroke:#203c54;stroke-width:1.2}.line{stroke:#4dd9d1;stroke-width:2;fill:none;marker-end:url(#arrow)}</style>
+  </defs>
+  <rect width="1200" height="680" rx="24" fill="url(#bg)"/>
+  <text x="56" y="62" class="title">NimbusLab · Problem 01 architecture</text>
+  <text x="58" y="91" class="body muted">Tenant-aware IaaS simulator · web console, REST API, transactional placement, metered lifecycle events</text>
+  <rect x="60" y="145" width="250" height="430" rx="18" class="box" filter="url(#shadow)"/>
+  <text x="88" y="184" class="label">User interface</text><text x="88" y="209" class="body muted">Next.js App Router · shadcn/ui</text>
+  <rect x="84" y="238" width="202" height="82" rx="12" class="inner"/><text x="104" y="269" class="label">NimbusLab console</text><text x="104" y="294" class="body muted">Hosts · VMs · billing · events</text>
+  <rect x="84" y="342" width="202" height="82" rx="12" class="inner"/><text x="104" y="373" class="label">Supabase Auth</text><text x="104" y="398" class="body muted">Session cookies · tenant roles</text>
+  <rect x="84" y="446" width="202" height="94" rx="12" class="inner"/><text x="104" y="478" class="label">JSON REST API</text><text x="104" y="503" class="body muted">Zod validation · auth checks</text><text x="104" y="523" class="body muted">/health · VM lifecycle</text>
+  <rect x="475" y="145" width="270" height="430" rx="18" class="box" filter="url(#shadow)"/>
+  <text x="503" y="184" class="label">Application platform</text><text x="503" y="209" class="body muted">Vercel Hobby · Next.js serverless</text>
+  <rect x="499" y="238" width="222" height="105" rx="12" class="inner"/><text x="519" y="270" class="label">API authorization</text><text x="519" y="296" class="body muted">Supabase user session</text><text x="519" y="318" class="body muted">Explicit role + tenant scope</text>
+  <rect x="499" y="366" width="222" height="146" rx="12" class="inner"/><text x="519" y="398" class="label">Transactional RPCs</text><text x="519" y="424" class="body muted">Best-Fit / First-Fit</text><text x="519" y="446" class="body muted">Host locks prevent overfill</text><text x="519" y="468" class="body muted">Start · stop · migrate · end</text><text x="519" y="490" class="body muted">Running-interval billing</text>
+  <rect x="910" y="145" width="230" height="430" rx="18" class="box" filter="url(#shadow)"/>
+  <text x="938" y="184" class="label">Data plane</text><text x="938" y="209" class="body muted">Supabase Free · PostgreSQL</text>
+  <rect x="934" y="238" width="182" height="78" rx="12" class="inner"/><text x="953" y="270" class="label">Tenant tables</text><text x="953" y="294" class="body muted">VMs · hosts · membership</text>
+  <rect x="934" y="338" width="182" height="78" rx="12" class="inner"/><text x="953" y="370" class="label">Row security</text><text x="953" y="394" class="body muted">RLS on every tenant table</text>
+  <rect x="934" y="438" width="182" height="102" rx="12" class="inner"/><text x="953" y="470" class="label">Append-only events</text><text x="953" y="494" class="body muted">Creation · usage · migration</text><text x="953" y="516" class="body muted">Billing source of truth</text>
+  <path d="M310 286H465" class="line"/><path d="M310 489H465" class="line"/><path d="M745 286H900" class="line"/><path d="M745 435H900" class="line"/>
+  <text x="320" y="270" class="body muted">HTTPS</text><text x="320" y="475" class="body muted">JSON</text><text x="757" y="270" class="body muted">Auth session</text><text x="757" y="419" class="body muted">SQL + RLS</text>
+  <rect x="60" y="612" width="1080" height="1" fill="#24415a"/><text x="60" y="642" class="body muted">Security: publishable key only in browser · service-role key not used · mutations authorized again inside Postgres RPCs</text>
+</svg>
