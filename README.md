@@ -93,7 +93,7 @@ For a second tenant account, repeat the tenant insert with a different user emai
 
 ## Important links
 
-- Live app: [nimbuslab-nine.vercel.app](https://nimbuslab-nine.vercel.app) (SSO-protected)
+- Live app: [nimbuslab-nine.vercel.app](https://nimbuslab-nine.vercel.app)
 - GitHub repository: [kamran123405/nimbuslab](https://github.com/kamran123405/nimbuslab)
 - Vercel project: NimbusLab (Hobby)
 - Supabase project: [NimbusLab](https://supabase.com/dashboard/project/bngsqmbzqdcexaawyurs) (schema installed; Auth users and memberships must be provisioned before sign-in)
