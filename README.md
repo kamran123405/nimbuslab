@@ -27,6 +27,8 @@ Vercel is the PaaS host for the Next.js UI and serverless REST API. It keeps the
 
 ![NimbusLab architecture](public/architecture.png)
 
+Editable Mermaid version: [architecture digram.md](<architecture digram.md>).
+
 ## Zero-cost declaration
 
 The project uses the Vercel Hobby and Supabase Free plans and does not use paid add-ons. No payment card or paid resource is required by this repository. Free-plan quotas and availability limits still apply; review the provider dashboards before changing plans.
@@ -97,7 +99,7 @@ For a second tenant account, repeat the tenant insert with a different user emai
 - Health check: [nimbuslab-nine.vercel.app/health](https://nimbuslab-nine.vercel.app/health)
 - GitHub repository: [kamran123405/nimbuslab](https://github.com/kamran123405/nimbuslab)
 - Vercel project: NimbusLab (Hobby)
-- Supabase project: [NimbusLab](https://supabase.com/dashboard/project/bngsqmbzqdcexaawyurs) (schema installed; Auth users and memberships must be provisioned before sign-in)
+- Supabase project: [NimbusLab](https://supabase.com/dashboard/project/bngsqmbzqdcexaawyurs) (schema, Auth users, and tenant memberships configured)
 
 ## Work and AI declaration
 
